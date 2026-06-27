@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+.venv310/
+.DS_Store
+.claude/
+clip.webm
+sesler/*.orig.mp4
